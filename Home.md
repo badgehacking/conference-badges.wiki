@@ -83,7 +83,7 @@ Over the years, many hacker, software, and electronics conferences have produced
 
 ## Other Useful Resources
 
-* [YouTube: Hackaday Supercon - Kerry Scharfglass : The Economics of Conference Badges at Medium Scale])(https://www.youtube.com/watch?v=dclrWKY_n9s)
+* [YouTube: Hackaday Supercon - Kerry Scharfglass : The Economics of Conference Badges at Medium Scale](https://www.youtube.com/watch?v=dclrWKY_n9s)
 * https://badge.team/
 * https://badge.life
 * https://badgesbadgesbadges.com/ - service run by [Cyber City Circuits](https://cybercitycircuits.com) to design and produce event badges
