@@ -20,7 +20,7 @@ Over the years, many hacker, software, and electronics conferences have produced
 
 ### Open Hardware Summit
 * 2020 - Smart Watch
-- 2024 - PCB Art - bare board with BOM
+* 2024 - PCB Art - bare board with BOM
 * 2025 - Fabric Arts - https://www.instagram.com/reel/DJZl2vqgi0a/
 
 ### Hackers on Planet Earth
