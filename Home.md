@@ -82,6 +82,6 @@ Over the years, many hacker, software, and electronics conferences have produced
 
 ## Other Useful Resources
 
-https://www.youtube.com/watch?v=dclrWKY_n9s
-https://badge.team/
-https://badge.life
+* [YouTube: Hackaday Supercon - Kerry Scharfglass : The Economics of Conference Badges at Medium Scale])(https://www.youtube.com/watch?v=dclrWKY_n9s)
+* https://badge.team/
+* https://badge.life
