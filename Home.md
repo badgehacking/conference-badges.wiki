@@ -41,8 +41,9 @@ Over the years, many hacker, software, and electronics conferences have produced
 ### Phreaknic
 * 1999 VIP Badge - reused modem PCB with silkscreen, no active electronics
 
-### DefCon
-* 2015 - DefCon23 vinyl record
+### DEF CON
+* 2015 - DEFCON 23 - vinyl record - https://stewilliams.com/is-this-the-most-puzzling-def-con-attendee-badge-yet-on-record/
+* 2024 - DEFCON 32 - DRP2350 "GameBoy" badge - https://www.theregister.com/2024/08/13/defcon_badge_disagreement_gets_physical/, https://marwilliams.art/blogs/projects/def-con-32-badges
 
 ### South by Southwest
 * 2013 SXSW Create: Sparkfun Badger https://learn.sparkfun.com/tutorials/badgerhack/, https://www.youtube.com/watch?v=qAIXJasd54c
