@@ -20,7 +20,8 @@ Over the years, many hacker, software, and electronics conferences have produced
 
 ### Open Hardware Summit
 * 2020 - Smart Watch
-* 2025 - Fabric Arts
+- 2024 - PCB Art - bare board with BOM
+* 2025 - Fabric Arts - https://www.instagram.com/reel/DJZl2vqgi0a/
 
 ### Hackers on Planet Earth
 * 2010 (The Next Hope) - https://www.youtube.com/watch?v=iZlTjAnLtsk
@@ -41,6 +42,7 @@ Over the years, many hacker, software, and electronics conferences have produced
 * 1999 VIP Badge - reused modem PCB with silkscreen, no active electronics
 
 ### DefCon
+* 2015 - DefCon23 vinyl record
 
 ### South by Southwest
 * 2013 SXSW Create: Sparkfun Badger https://learn.sparkfun.com/tutorials/badgerhack/, https://www.youtube.com/watch?v=qAIXJasd54c
@@ -53,6 +55,22 @@ Over the years, many hacker, software, and electronics conferences have produced
 
 ### AWS ReInvent
 * 2023 - IoT Workshop Demo badge https://www.seeedstudio.com/AWS-IoT-Connected-Product-p-5844.html
+
+### Chaos Computer Camp
+* 2019 - Card10
+* 2023 - flow3r Badge - https://events.ccc.de/en/2023/06/05/camp23-the-flow3r-badge/
+
+### New Relic Future Stack
+* 2013 - Electric Imp-based badge
+
+### Grace Hopper
+* 2015 - eight-by-eight blinky - https://shop.blinkinlabs.com/collections/wearables/products/eightbyeight-blinky, https://github.com/blinkinlabs/eightbyeight
+
+### HushCon
+* 2016 - WiFi Pagers! - https://trmm.net/Hushcon/#hushcon-2016-pagers
+
+### SHA
+* 2017 - eInk badge - https://trmm.net/Gamebadge/
 
 ## Commercial Off-the-Shelf Badges
 
