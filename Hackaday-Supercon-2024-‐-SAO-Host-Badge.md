@@ -1,5 +1,7 @@
 # Hardware
 
+![SAO Badge with assorted add-ons](https://github.com/Hack-a-Day/2024-Supercon-8-Add-On-Badge/blob/main/resources/badge_photos/supercon8_sao_badge_featured.png?raw=true)
+
 * Raspberry Pi Pico (dev board soldered to badge)
 * 3 hardware buttons (A, B, C)
 * 2xAA battery connectors
