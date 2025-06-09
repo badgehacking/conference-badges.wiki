@@ -14,7 +14,7 @@ Over the years, many hacker, software, and electronics conferences have produced
 * 2019 (Supercon 5) - FPGA badge - https://www.youtube.com/watch?v=3se_L0tRZeg, https://www.youtube.com/watch?v=embRr2TTIKs, https://www.youtube.com/watch?v=X39nnPWmkvA
 * 2020 (Remoticon) - no badge
 * 2021 (Remoticon 2) - https://hackaday.io/project/182027-remoticon-2-badge
-* [2022 (Supercon 6) - Voja4 computer](Hackaday-Supercon-6---2022---Voja4-computer)
+* [2022 (Supercon 6) - Voja4 computer](Hackaday-Supercon-6-‐-2022-‐-Voja4-computer)
 * [2023 (Supercon 7) - Vectorscope](Hackaday-Supercon-7-‐-2023-‐-Vectorscope)
 * [2024 (Supercon 8) - SAO Host](Hackaday-Supercon-8-2024-‐-SAO-Host)
 
