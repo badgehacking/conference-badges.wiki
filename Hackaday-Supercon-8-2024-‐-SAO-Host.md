@@ -18,15 +18,18 @@
 * 6 SAO connectors with regulated power and individual GPIO and I2C lines routed to Pico
 * came with four SAOs: petal display, capacitive ring, protoboard, and CH32V003 protoboard
 
-# Links
+# Main Links
 
 * GitHub: [github.com/Hack-a-Day/2024-Supercon-8-Add-On-Badge](https://github.com/Hack-a-Day/2024-Supercon-8-Add-On-Badge)
 * Hackaday: [The 2024 Hackaday Supercon SAO Badge Reveal](https://hackaday.com/2024/10/22/the-2024-hackaday-supercon-sao-badge-reveal/)
+* Hackaday: [The Badge Hacks of Supercon](https://hackaday.com/2024/11/09/the-badge-hacks-of-supercon/)
+* YouTube: [Supercon 2024: Badge Hacking + SAO Prize Ceremony (Hackaday)](https://www.youtube.com/watch?v=Iz-HrZkzUlk)
+* YouTube: [Hackaday Superconference 2024 SAO Badge (Mark M)](https://www.youtube.com/watch?v=z7MSywf7js4)
+
+# Related Links
+
 * Hackaday: [SuperCon 2024 Badge Add-On Winners](https://hackaday.com/2024/11/04/supercon-2024-badge-add-on-winners/)
 * Hackaday: [Supercon 2024 Flower SAO Badge Redrawing In KiCad](https://hackaday.com/2024/10/31/supercon-2024-flower-sao-badge-redrawing-in-kicad/)
 * Hackaday: [There’s Already A Nixie Addon For The 2024 Supercon Badge](https://hackaday.com/2024/09/12/theres-already-a-nixie-addon-for-the-2024-supercon-badge/)
 * Hackaday: [Supercon 2024: May The Best Badge Add-Ons Win](https://hackaday.com/2024/08/27/supercon-2024-may-the-best-badge-add-ons-win/)
-* Hackaday: [The Badge Hacks of Supercon](https://hackaday.com/2024/11/09/the-badge-hacks-of-supercon/)
-* YouTube: [Supercon 2024: Badge Hacking + SAO Prize Ceremony (Hackaday)](https://www.youtube.com/watch?v=Iz-HrZkzUlk)
-* YouTube: [Hackaday Superconference 2024 SAO Badge (Mark M)](https://www.youtube.com/watch?v=z7MSywf7js4)
 * YouTube: [Super Add-On Badge Boards of 2024 (Digikey)](https://www.youtube.com/watch?v=EPmvzNB2-kA)
