@@ -1,3 +1,8 @@
+![SoC: RP2040](https://img.shields.io/badge/SoC-RP2040-green)
+![Architecture: ARM Cortex-M0+](https://img.shields.io/badge/Architecture-ARM_Cortex--M0+-blue)
+![SAO Connectors: 6](https://img.shields.io/badge/SAO_Connectors-6-red)
+![Power: 3V via 2 x AA](https://img.shields.io/badge/Power-3V_via_2_x_AA-purple)
+
 # Hardware
 
 ![SAO Badge with assorted add-ons](https://github.com/Hack-a-Day/2024-Supercon-8-Add-On-Badge/blob/main/resources/badge_photos/supercon8_sao_badge_featured.png?raw=true)
