@@ -15,8 +15,8 @@ Over the years, many hacker, software, and electronics conferences have produced
 * 2020 (Remoticon) - no badge
 * 2021 (Remoticon 2) - https://hackaday.io/project/182027-remoticon-2-badge
 * 2022 (Supercon 6) - 4-bit Computer - https://www.youtube.com/watch?v=X-XJmlMLx7k&t=867s&pp=ygUSSE9QRSBiYWRnZSBoYWNraW5n, https://www.youtube.com/watch?v=ix__enrtYF4
-* 2023 (Supercon 7) - Vectorscope - https://www.youtube.com/watch?v=11Js0cOif4c
-* [2024 (Supercon 8) - SAO Host](Hackaday-Supercon-2024-‐-SAO-Host-Badge)
+* [2023 (Supercon 7) - Vectorscope](Hackaday-Supercon-7-‐-2023-‐-Vectorscope)
+* [2024 (Supercon 8) - SAO Host](Hackaday-Supercon-8-2024-‐-SAO-Host)
 
 ### Open Hardware Summit
 * 2020 - Smart Watch
