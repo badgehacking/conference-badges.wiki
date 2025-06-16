@@ -73,6 +73,9 @@ Over the years, many hacker, software, and electronics conferences have produced
 ### SHA
 * 2017 - eInk badge - https://trmm.net/Gamebadge/
 
+### WHY (What Hackers Yearn) Camp
+* 2025 - https://why2025.org/post/494-a-first-look-at-the-why2025-badge-prototyping-complete
+
 ## Commercial Off-the-Shelf Badges
 
 * Adafruit PyBadge - https://www.adafruit.com/product/4200, https://www.adafruit.com/product/3939 (low cost)
