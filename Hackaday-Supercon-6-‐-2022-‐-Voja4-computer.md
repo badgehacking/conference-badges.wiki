@@ -24,6 +24,7 @@
 * YouTube: [Hackaday Supercon 2022: Badge Hacking Awards Ceremony (Hackaday)](https://www.youtube.com/watch?v=X-XJmlMLx7k)
 * YouTube: [Hackaday Supercon Badge 2022 (Voja Antonic)](https://www.youtube.com/watch?v=ix__enrtYF4)
 * Hackaday.io: [2022 Hackaday Supercon 6 Badge Guide](https://hackaday.io/project/188025-2022-hackaday-supercon-6-badge-guide)
+* Discord: [#voja4 on Hackaday](https://discord.com/channels/879434765390975007/1038164670168711250)
 
 # Related Links
 
