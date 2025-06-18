@@ -88,16 +88,15 @@ Over the years, many hacker, software, and electronics conferences have produced
 * Pimoroni Tufty2040 https://shop.pimoroni.com/products/tufty-2040
 
 ## Simple (Shitty) Add-Ons
+
 * Hackaday.io: [Simple Add-ons (SAO)](https://hackaday.io/project/175182-simple-add-ons-sao)
 * Hackaday: [An Ode To The SAO](https://hackaday.com/2024/09/26/an-ode-to-the-sao/)
 * Hackaday: [Introducing The Shitty Add-On V1.69bis Standard](https://hackaday.com/2019/03/20/introducing-the-shitty-add-on-v1-69bis-standard/)
 * Hackaday.io: [Shitty Add-Ons](https://hackaday.io/project/52950-shitty-add-ons) - original specification
 
-
-
 ## Other Useful Resources
 
-* [YouTube: Hackaday Supercon - Kerry Scharfglass : The Economics of Conference Badges at Medium Scale](https://www.youtube.com/watch?v=dclrWKY_n9s)
-* https://badge.team/
-* https://badge.life
-* https://badgesbadgesbadges.com/ - service run by [Cyber City Circuits](https://cybercitycircuits.com) to design and produce event badges
+* YouTube: [Hackaday Supercon - Kerry Scharfglass : The Economics of Conference Badges at Medium Scale](https://www.youtube.com/watch?v=dclrWKY_n9s)
+* [badge.team](https://badge.team/) - open source event badges for hacker events
+* [Badge Life](https://badge.life) - DEFCon focused information source on electronic badges
+* [Badges Badges Badges.com](https://badgesbadgesbadges.com/) - service run by [Cyber City Circuits](https://cybercitycircuits.com) to design and produce event badges
