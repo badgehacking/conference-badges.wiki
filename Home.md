@@ -76,6 +76,9 @@ Over the years, many hacker, software, and electronics conferences have produced
 ### WHY (What Hackers Yearn) Camp
 * 2025 - https://why2025.org/post/494-a-first-look-at-the-why2025-badge-prototyping-complete
 
+### Twilio Signal
+* 2018 - Twilio Hackpack v.4 Challenger Edition - https://hackpack.cc/, https://www.twilio.com/en-us/blog/open-source-hardware-badge-hackpack-v4
+
 ## Commercial Off-the-Shelf Badges
 
 * Adafruit PyBadge - https://www.adafruit.com/product/4200, https://www.adafruit.com/product/3939 (low cost)
@@ -83,6 +86,14 @@ Over the years, many hacker, software, and electronics conferences have produced
 * Adafruit Clue - https://www.adafruit.com/product/4500
 * Pimoroni Badger2040 and Badger 2040W https://shop.pimoroni.com/products/badger-2040, https://shop.pimoroni.com/products/badger-2040-w
 * Pimoroni Tufty2040 https://shop.pimoroni.com/products/tufty-2040
+
+## Simple (Shitty) Add-Ons
+* Hackaday.io: [Simple Add-ons (SAO)](https://hackaday.io/project/175182-simple-add-ons-sao)
+* Hackaday: [An Ode To The SAO](https://hackaday.com/2024/09/26/an-ode-to-the-sao/)
+* Hackaday: [Introducing The Shitty Add-On V1.69bis Standard](https://hackaday.com/2019/03/20/introducing-the-shitty-add-on-v1-69bis-standard/)
+* Hackaday.io: [Shitty Add-Ons](https://hackaday.io/project/52950-shitty-add-ons) - original specification
+
+
 
 ## Other Useful Resources
 
