@@ -11,7 +11,7 @@ Over the years, many hacker, software, and electronics conferences have produced
 * 2017 (Supercon 3) - Camera - https://www.youtube.com/watch?v=FnbylR_kWzM, https://www.youtube.com/watch?v=zOc79ERzj0s
 * 2018 (Supercon 4) - Retrocomputer - https://www.youtube.com/watch?v=WCLlz_taeQk, https://www.youtube.com/watch?v=4WxPGLsdbB8, https://www.youtube.com/watch?v=3y-iwzITT8g
 * 2018 Belgrade - https://youtu.be/LQJ6CCXEXs4
-* 2019 (Supercon 5) - FPGA badge - https://www.youtube.com/watch?v=3se_L0tRZeg, https://www.youtube.com/watch?v=embRr2TTIKs, https://www.youtube.com/watch?v=X39nnPWmkvA
+* [2019 (Supercon 5) - FPGA badge](Hackaday-Supercon-5---2019---FPGA)
 * 2020 (Remoticon) - no badge
 * 2021 (Remoticon 2) - https://hackaday.io/project/182027-remoticon-2-badge
 * [2022 (Supercon 6) - Voja4 computer](Hackaday-Supercon-6-‐-2022-‐-Voja4-computer)
