@@ -25,6 +25,7 @@
 * Hackaday: [A Look At All The Badge Hacks Of Supercon 2023](https://hackaday.com/2023/11/15/a-look-at-all-the-badge-hacks-of-supercon-2023/)
 * YouTube: [Hackaday Superconference 2023: Badge Hacking Ceremony (Hackaday)](https://www.youtube.com/watch?v=11Js0cOif4c)
 * YouTube: [Hacker's Guide to the 2023 Hackaday Supercon (SecurityFWD)](https://www.youtube.com/watch?v=aRbyjpb1a9g)
+* Discord: [#vectorscope on Hackaday](https://discord.com/channels/879434765390975007/1163976761013436446)
 
 # Related Links
 
