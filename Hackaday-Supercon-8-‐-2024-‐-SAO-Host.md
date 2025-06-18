@@ -33,3 +33,4 @@
 * Hackaday: [There’s Already A Nixie Addon For The 2024 Supercon Badge](https://hackaday.com/2024/09/12/theres-already-a-nixie-addon-for-the-2024-supercon-badge/)
 * Hackaday: [Supercon 2024: May The Best Badge Add-Ons Win](https://hackaday.com/2024/08/27/supercon-2024-may-the-best-badge-add-ons-win/)
 * YouTube: [Super Add-On Badge Boards of 2024 (Digikey)](https://www.youtube.com/watch?v=EPmvzNB2-kA)
+* Hackaday: [Clever PCBs Straighten Out The Supercon SAO Badge](https://hackaday.com/2025/01/13/clever-pcbs-straighten-out-the-supercon-sao-badge/)
