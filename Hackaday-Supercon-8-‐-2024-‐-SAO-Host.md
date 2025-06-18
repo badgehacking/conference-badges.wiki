@@ -25,6 +25,7 @@
 * Hackaday: [The Badge Hacks of Supercon](https://hackaday.com/2024/11/09/the-badge-hacks-of-supercon/)
 * YouTube: [Supercon 2024: Badge Hacking + SAO Prize Ceremony (Hackaday)](https://www.youtube.com/watch?v=Iz-HrZkzUlk)
 * YouTube: [Hackaday Superconference 2024 SAO Badge (Mark M)](https://www.youtube.com/watch?v=z7MSywf7js4)
+* Discord: [#sao-badge on Hackaday](https://discord.com/channels/879434765390975007/1283197908346470524)
 
 # Related Links
 
