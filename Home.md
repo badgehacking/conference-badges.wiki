@@ -100,3 +100,4 @@ Over the years, many hacker, software, and electronics conferences have produced
 * [badge.team](https://badge.team/) - open source event badges for hacker events
 * [Badge Life](https://badge.life) - DEFCon focused information source on electronic badges
 * [Badges Badges Badges.com](https://badgesbadgesbadges.com/) - service run by [Cyber City Circuits](https://cybercitycircuits.com) to design and produce event badges
+* [A Quick History of Active Badges](http://ferretronix.com/tech/badge_uP/index.html)
